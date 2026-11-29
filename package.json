@@ -47,7 +47,7 @@
     "hasown": "^2.0.4",
     "helmet": "^8.3.0",
     "http-errors": "^2.0.1",
-    "http-status-code": "^2.1.0",
+    "http-status-codes": "^2.3.0",
     "iconv-lite": "^0.7.3",
     "inherits": "^2.0.4",
     "ipaddr.js": "^1.9.1",
@@ -101,6 +101,7 @@
     "vary": "^1.1.2",
     "webidl-conversions": "^8.0.1",
     "whatwg-url": "^15.1.0",
-    "wrappy": "^1.0.2"
+    "wrappy": "^1.0.2",
+    "yaml": "^2.9.1"
   }
 }
